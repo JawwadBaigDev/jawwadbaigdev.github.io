@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360">
+<defs>
+<path id="hill" d="M-151 0C-153-40-129-78-62-78S-9-122 46-103S82-53 127-35S149 77 53 81S27 112-54 99S-149 41-151 0Z"/>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 2V0H2" stroke="#94d9c4" fill="none"/></pattern>
+<path id="route" d="M-15 318C42 322 93 294 103 246C125 142 301 255 283 153C269 74 347 110 381 76Q413 44 523 42"/>
+</defs>
+<rect width="500" height="360" fill="#104644"/>
+<g fill="none" stroke="#83c2ae" stroke-width="1.1" opacity=".27"><g transform="translate(88 60) rotate(-32)"><use href="#hill" transform="scale(0.18)"/><use href="#hill" transform="scale(0.28)"/><use href="#hill" transform="scale(0.38)"/><use href="#hill" transform="scale(0.47)"/><use href="#hill" transform="scale(0.57)"/><use href="#hill" transform="scale(0.67)"/><use href="#hill" transform="scale(0.77)"/><use href="#hill" transform="scale(0.87)"/><use href="#hill" transform="scale(0.96)"/><use href="#hill" transform="scale(1.06)"/><use href="#hill" transform="scale(1.16)"/><use href="#hill" transform="scale(1.26)"/><use href="#hill" transform="scale(1.36)"/><use href="#hill" transform="scale(1.45)"/><use href="#hill" transform="scale(1.55)"/><use href="#hill" transform="scale(1.65)"/></g>
+<g transform="translate(380 340) rotate(-16)"><use href="#hill" transform="scale(0.18)"/><use href="#hill" transform="scale(0.28)"/><use href="#hill" transform="scale(0.38)"/><use href="#hill" transform="scale(0.47)"/><use href="#hill" transform="scale(0.57)"/><use href="#hill" transform="scale(0.67)"/><use href="#hill" transform="scale(0.77)"/><use href="#hill" transform="scale(0.87)"/><use href="#hill" transform="scale(0.96)"/><use href="#hill" transform="scale(1.06)"/><use href="#hill" transform="scale(1.16)"/><use href="#hill" transform="scale(1.26)"/><use href="#hill" transform="scale(1.36)"/><use href="#hill" transform="scale(1.45)"/><use href="#hill" transform="scale(1.55)"/><use href="#hill" transform="scale(1.65)"/></g>
+<g transform="translate(469 25) rotate(60)"><use href="#hill" transform="scale(0.18)"/><use href="#hill" transform="scale(0.28)"/><use href="#hill" transform="scale(0.38)"/><use href="#hill" transform="scale(0.47)"/><use href="#hill" transform="scale(0.57)"/><use href="#hill" transform="scale(0.67)"/><use href="#hill" transform="scale(0.77)"/><use href="#hill" transform="scale(0.87)"/><use href="#hill" transform="scale(0.96)"/></g>
+<g transform="translate(-110 320) rotate(31)"><use href="#hill" transform="scale(0.18)"/><use href="#hill" transform="scale(0.28)"/><use href="#hill" transform="scale(0.38)"/><use href="#hill" transform="scale(0.47)"/><use href="#hill" transform="scale(0.57)"/><use href="#hill" transform="scale(0.67)"/><use href="#hill" transform="scale(0.77)"/><use href="#hill" transform="scale(0.87)"/><use href="#hill" transform="scale(0.96)"/><use href="#hill" transform="scale(1.06)"/><use href="#hill" transform="scale(1.16)"/></g></g>
+<rect width="500" height="360" fill="url(#grid)" opacity=".55"/>
+<g fill="none" stroke-linecap="round">
+<use href="#route" stroke="#093230" stroke-width="26"/>
+<use href="#route" stroke="#78b2a1" stroke-width="19"/>
+<use href="#route" stroke="#13423f" stroke-width="16"/>
+<use href="#route" stroke="#ffce79" stroke-width="4"/>
+<path d="M276 193L329 213H452M287 148L330 130H452" stroke="#fff3c8" stroke-width="1.4"/>
+</g>
+<g fill="#ffda8e" stroke="#173d3a" stroke-width="3"><circle cx="276" cy="193" r="8"/><circle cx="283" cy="148" r="8"/></g>
+<g fill="none" stroke="#ffda8e" stroke-width="1.2"><circle cx="276" cy="193" r="14"/><circle cx="283" cy="148" r="14"/></g>
+<g fill="#fff9e8" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">
+<text x="335" y="122">THURSDAY</text><text x="335" y="205">MONDAY</text>
+<g transform="translate(34 35)"><circle r="6" fill="#ffce79"/><text x="16" y="5" font-weight="bold">BRAKING EVENTS</text></g>
+<path d="M41 261l6-23 6 23-6-5z"/><text x="42" y="232">N</text>
+</g>
+<path fill="none" stroke="#99dcca" stroke-width="2" d="M178 307h20l8-13 6 13h15l7-39 10 55 9-16h16l9-5 5 5h31l6-16 7 16h18l8-45 8 60 10-15h12l7-5 4 5h74"/>
+</svg>
