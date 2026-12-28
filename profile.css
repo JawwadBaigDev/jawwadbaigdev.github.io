@@ -44,6 +44,9 @@ figcaption,.poster a>span{display:block;font-size:15px;line-height:1.45;padding-
 .spotlight h3{margin:7px 0 10px}
 .example{background:#103c3b;border-radius:14px;overflow:hidden}
 .example img{border-radius:0}
+.research-film{min-width:0}
+.research-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fff}
+.research-film a{display:inline-block;margin-top:12px;color:#abded3}
 .example figcaption{padding:20px 7% 25px;border-top:1px solid #36615d}
 .example p{font-size:clamp(22px,2vw,28px);color:#fffef5;margin:9px 0 0;letter-spacing:-.02em;line-height:1.24}
 .example .label,footer .label{color:#abded3;font-size:11px}
