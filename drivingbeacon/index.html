@@ -50,8 +50,21 @@ footer{padding:26px 0;color:var(--muted)}
 .comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:23px 0 14px}
 .comparison article:first-child{border-top:4px solid var(--green)}
 .diagram{margin:22px 0 0;max-width:880px}
+.participant-ratings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 16px}
+.participant-ratings div{display:flex;flex-direction:column;gap:6px;padding:16px 18px;background:#e0f4ed;border:1px solid #9cccbf;border-radius:12px}
+.participant-ratings dt{font-weight:650}
+.participant-ratings dd{margin:auto 0 0;color:var(--green);font-size:1.85rem;font-weight:750;font-variant-numeric:tabular-nums}
+.participant-ratings dd span{font-size:.95rem;font-weight:600}
+.participant-quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 12px}
+.participant-quotes blockquote{margin:0;padding:16px 18px;border-inline-start:3px solid #738bb0;background:var(--ice);border-radius:0 12px 12px 0}
+.participant-quotes p{margin:0}
+.viva-slide{margin-top:20px;max-width:880px}
+.viva-slide summary{cursor:pointer;color:var(--blue);font-weight:650}
+.viva-slide figure{margin-top:12px}
+.viva-slide img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 @media(max-width:760px){.evidence,.comparison{grid-template-columns:1fr}}
 @media(max-width:760px){.hero,.poster{grid-template-columns:1fr}}
+@media(max-width:600px){.participant-ratings,.participant-quotes{grid-template-columns:1fr}}
 @media(max-width:520px){.rates{grid-template-columns:1fr}.rate{padding:14px}.wrap{width:calc(100% - 32px)}}
 </style>
 </head>
@@ -84,6 +97,21 @@ footer{padding:26px 0;color:var(--muted)}
 <p>The differences across phases were statistically significant (<i>p</i> &lt; .0001 for the overall phase effect). The study tracked detected events and used a within-driver design without a parallel control group. The three-week follow-up measured short-term changes. The evaluation did not measure crashes or injuries.</p>
 <p><a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">Read the study results and limitations in Section 6.1 and Table 4</a></p>
 </section>
+<section id="participant-feedback" aria-labelledby="participant-feedback-title">
+<h2 id="participant-feedback-title">What drivers reported</h2>
+<p>Twenty-five of the 30 UK field-study participants completed the final in-app questionnaire. These scores show their average level of agreement on a scale from 1 (strongly disagree) to 5 (strongly agree).</p>
+<dl class="participant-ratings">
+<div><dt>Would recommend the app</dt><dd>4.8 <span>out of 5</span></dd></div>
+<div><dt>More aware of their driving habits</dt><dd>4.7 <span>out of 5</span></dd></div>
+<div><dt>Personalized feedback was more useful than generic tips</dt><dd>4.6 <span>out of 5</span></dd></div>
+</dl>
+<div class="participant-quotes">
+<blockquote><p>“It was useful to know where I was speeding. Especially when it mentioned schools, it made me more careful.”</p></blockquote>
+<blockquote><p>“Even when I drove well, it said so — that was motivating.”</p></blockquote>
+</div>
+<p>Participants also asked for visual progress summaries and more control over the frequency and detail of reports.</p>
+<p class="note">Source · PhD thesis, Section 6.5, Table 6.3 and Appendix B. The quotes are anonymous excerpts. The ratings describe participants’ experiences.</p>
+</section>
 <section id="conference" aria-labelledby="conference-title">
 <h2 id="conference-title">INLG 2026 · Best Evaluation Award</h2>
 <p>The 19th International Conference on Natural Language Generation recognised the paper by Iniakpokeikiye Peter Thompson, Jawwad Baig, Ehud Reiter, and Dewei Yi. Thompson and Baig contributed equally. <a href="https://aclanthology.org/2026.inlg-long.pdf#page=6">See the award listing in the conference proceedings</a>.</p>
@@ -110,6 +138,12 @@ footer{padding:26px 0;color:var(--muted)}
 </div>
 <p class="note">The INLG paper compares design choices in the UK and Nigerian systems. The studies used different event definitions, durations and recruitment, so their outcome rates do not establish which system works better.</p>
 <figure class="diagram"><img src="./drivingbeacon-feedback.svg" width="1200" height="450" loading="lazy" alt="DrivingBeacon diagram showing journey data and road context feeding a personalized post-trip report"><figcaption>DrivingBeacon prototype workflow · based on the UK architecture in the <a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">published comparison</a>.</figcaption></figure>
+<details class="viva-slide">
+<summary>See the prototype data flow from the PhD viva</summary>
+<p>Rules select the observations used in the report. A language model refines the wording using a self-reported driver profile. Drivers review daily or weekly reports in the app after driving.</p>
+<figure><a href="./viva-prototype-data-flow.webp"><img src="./viva-prototype-data-flow.webp" width="1920" height="1080" loading="lazy" alt="Viva diagram showing the DrivingBeacon prototype receiving a driver profile and mobile telematics data and delivering feedback reports in the app"></a>
+<figcaption>PhD viva · system design, slide 46. <a href="./viva-prototype-data-flow.webp">Open the full-resolution slide</a>.</figcaption></figure>
+</details>
 </section>
 <section id="publications" aria-labelledby="papers-title">
 <h2 id="papers-title">Publications and recognition</h2>
@@ -121,7 +155,6 @@ footer{padding:26px 0;color:var(--muted)}
 <div><h2 id="poster-title">Presenting at SICSA</h2><p>Dr Baig presented the DrivingBeacon research poster at the SICSA PhD Conference. The poster shows examples of how journey data, maps, and detected events can inform driver feedback.</p><p><a href="../photos/drivingbeacon-poster-1760.webp">View the full DrivingBeacon research poster</a></p></div>
 <figure><img src="../photos/sicsa-presentation-720.webp" srcset="../photos/sicsa-presentation-720.webp 720w, ../photos/sicsa-presentation-1440.webp 1440w" sizes="(max-width: 760px) 94vw, 540px" width="1440" height="960" loading="lazy" alt="Dr Jawwad Baig beside his DrivingBeacon research poster at the SICSA PhD Conference"><figcaption>DrivingBeacon poster presentation · SICSA PhD Conference</figcaption></figure>
 </section>
-<section aria-labelledby="continuation-title"><h2 id="continuation-title">Adapting the research to U.S. roads</h2><p>A next step is to adapt the existing post-trip feedback system to U.S. road rules, local map data, and driver-coaching practices. The same approach could complement feedback tools used by driving instructors and fleet safety teams. The published field results above come from the UK prototype.</p></section>
 </main>
 <footer class="wrap"><a href="../">Dr Jawwad Baig’s research profile</a> · <a href="mailto:jawwad.baig1@abdn.ac.uk">University research contact</a></footer>
 </body>
