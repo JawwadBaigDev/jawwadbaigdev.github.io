@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DrivingBeacon | Driver feedback research by Dr Jawwad Baig</title>
+<meta name="description" content="DrivingBeacon turns trip data into personalized driver feedback. Explore the prototype, published UK field evaluation, INLG Best Evaluation Award, and SICSA research poster.">
+<link rel="canonical" href="https://jawwadbaigdev.github.io/drivingbeacon/">
+<style>
+:root{color-scheme:light;--ink:#142841;--muted:#425775;--blue:#234dc9;--ice:#edf3fb;--line:#d1dce9;--green:#006751}
+*{box-sizing:border-box}
+body{margin:0;background:#f8fafc;color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:#142841;color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:18px 0}
+header a{color:#fff;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.brand{font-weight:800;letter-spacing:.015em}
+a{color:var(--blue);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #4777e2;outline-offset:4px}
+section{padding:clamp(32px,6vw,72px) 0;border-bottom:1px solid var(--line)}
+.hero,.poster{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,62px)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.13}
+h1{font-size:clamp(2.5rem,5.8vw,4.6rem);letter-spacing:-.054em}
+h2{font-size:clamp(1.8rem,3.5vw,2.8rem);letter-spacing:-.036em}
+h3{font-size:1.15rem}
+p{margin-top:12px;max-width:72ch}
+.intro{font-size:1.15rem;color:var(--muted)}
+.byline,figcaption,.note{font-size:.92rem;color:var(--muted)}
+.award{display:inline-block;background:#e0f4ed;color:var(--green);font-weight:700;border-radius:7px;padding:5px 11px;margin-bottom:16px}
+video,.poster img{display:block;width:100%;height:auto;border-radius:12px;background:var(--ice);border:1px solid var(--line)}
+video{aspect-ratio:16/9}
+figcaption{margin-top:9px}
+.rates{margin:24px 0 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rate{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.rate strong{display:block;font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;font-variant-numeric:tabular-nums}
+.rate span{display:block;color:var(--muted)}
+.rate.featured{background:#e0f4ed;border-color:#9cccbf}
+.rate.featured strong{color:var(--green)}
+.paper{padding:18px 0;border-bottom:1px solid var(--line)}
+.paper:last-child{border-bottom:0;padding-bottom:0}
+.paper p{margin-top:6px}
+footer{padding:26px 0;color:var(--muted)}
+@media(max-width:760px){.hero,.poster{grid-template-columns:1fr}}
+@media(max-width:520px){.rates{grid-template-columns:1fr}.rate{padding:14px}.wrap{width:calc(100% - 32px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./">DrivingBeacon</a><nav aria-label="Research page"><a href="#evaluation">Evaluation</a><a href="#publications">Publications</a><a href="#poster">SICSA poster</a></nav></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="title">
+<div>
+<a class="award" href="https://aclanthology.org/2026.inlg-long.pdf#page=6">Best Evaluation Award · INLG 2026</a>
+<h1 id="title">DrivingBeacon</h1>
+<p class="intro">A research system that turns driving data into personalized feedback after a trip.</p>
+<p>Dr Jawwad Baig designed, built, and evaluated DrivingBeacon during his PhD in Computer Science at the University of Aberdeen. The prototype combines smartphone sensor data with road and location context. It uses natural language generation to explain detected events in plain language so drivers can reflect on their journeys.</p>
+<p class="byline">Dr Jawwad Baig · Honorary Research Fellow, Computer Science · University of Aberdeen</p>
+</div>
+<figure>
+<video controls playsinline preload="none" width="1920" height="1080" poster="../media/DrivingBeacon-Beyond-the-Score.jpg" aria-label="DrivingBeacon — Beyond the Score"><source src="../media/DrivingBeacon-Beyond-the-Score.mp4" type="video/mp4"></video>
+<figcaption><a href="../media/DrivingBeacon-Beyond-the-Score.mp4">Beyond the Score</a> · Two-minute film with English captions and an illustrated UK coaching example.</figcaption>
+</figure>
+</section>
+<section id="evaluation" aria-labelledby="evaluation-title">
+<h2 id="evaluation-title">What the UK field study found</h2>
+<p>The 12-week field evaluation followed 30 drivers. The mean rate of detected unsafe driving events was <strong>46.9% lower during personalized feedback</strong> than during baseline.</p>
+<p class="note">Mean detected unsafe driving events per 100 miles</p>
+<div class="rates">
+<div class="rate"><strong>68.8</strong>Baseline<span>4 weeks before feedback</span></div>
+<div class="rate featured"><strong>36.5</strong>During feedback<span>5 weeks with reports</span></div>
+<div class="rate"><strong>24.0</strong>After feedback<span>3 weeks after reports ended</span></div>
+</div>
+<p>The differences across phases were statistically significant (<i>p</i> &lt; .0001 for the overall phase effect). The study tracked detected events and used a within-driver design without a parallel control group. The three-week follow-up measured short-term changes. The evaluation did not measure crashes or injuries.</p>
+<p><a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">Read the study results and limitations in Section 6.1 and Table 4</a></p>
+</section>
+<section id="publications" aria-labelledby="papers-title">
+<h2 id="papers-title">Publications and recognition</h2>
+<article class="paper"><h3><a href="https://aclanthology.org/2026.inlg-long.60/">One Feedback System Does Not Fit All</a></h3><p>Thompson, Baig, Reiter, and Yi · INLG 2026. The paper examines how two driver-feedback systems use locally available data and reports separate field evaluations in the UK and Nigeria.</p><p><a href="https://aclanthology.org/2026.inlg-long.pdf#page=6">Best Evaluation Award in the conference proceedings</a></p></article>
+<article class="paper"><h3><a href="https://aclanthology.org/2022.nlg4health-1.1/">DrivingBeacon: Driving Behaviour Change Support System Considering Mobile Use and Geo-information</a></h3><p>Baig, Chen, Lin, and Reiter · 2022. The paper describes the earlier DrivingBeacon system and its initial evaluation.</p></article>
+<article class="paper"><h3><a href="https://um.org/umap2020/posters/dc2/index.html">A Personalised Intervention Model for Improving the Effectiveness of Driving-Behaviour Apps</a></h3><p>Baig · ACM UMAP 2020 Doctoral Consortium. This paper sets out the research questions behind the personalized feedback approach.</p></article>
+</section>
+<section id="poster" class="poster" aria-labelledby="poster-title">
+<div><h2 id="poster-title">Presenting at SICSA</h2><p>Dr Baig presented the DrivingBeacon research poster at the SICSA PhD Conference. The poster shows examples of how journey data, maps, and detected events can inform driver feedback.</p><p><a href="../photos/drivingbeacon-poster-1760.webp">View the full DrivingBeacon research poster</a></p></div>
+<figure><img src="../photos/sicsa-presentation-720.webp" srcset="../photos/sicsa-presentation-720.webp 720w, ../photos/sicsa-presentation-1440.webp 1440w" sizes="(max-width: 760px) 94vw, 540px" width="1440" height="960" loading="lazy" alt="Dr Jawwad Baig beside his DrivingBeacon research poster at the SICSA PhD Conference"><figcaption>DrivingBeacon poster presentation · SICSA PhD Conference</figcaption></figure>
+</section>
+<section aria-labelledby="continuation-title"><h2 id="continuation-title">Adapting the research to U.S. roads</h2><p>A next step is to adapt the existing post-trip feedback system to U.S. road rules, local map data, and driver-coaching practices. The same approach could complement feedback tools used by driving instructors and fleet safety teams. The published field results above come from the UK prototype.</p></section>
+</main>
+<footer class="wrap"><a href="../">Dr Jawwad Baig’s research profile</a> · <a href="mailto:jawwad.baig1@abdn.ac.uk">University research contact</a></footer>
+</body>
+</html>
