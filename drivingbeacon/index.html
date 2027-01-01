@@ -42,16 +42,26 @@ figcaption{margin-top:9px}
 .paper:last-child{border-bottom:0;padding-bottom:0}
 .paper p{margin-top:6px}
 footer{padding:26px 0;color:var(--muted)}
+.affiliation{font-size:.86rem;font-weight:750;letter-spacing:.055em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.evidence{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:25px;align-items:start}
+.evidence figure,.comparison article{border:1px solid var(--line);border-radius:14px;background:white;padding:clamp(15px,2.5vw,25px)}
+.evidence img,.diagram img{display:block;width:100%;height:auto;border-radius:6px}
+.evidence h3{margin-bottom:14px}
+.comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:23px 0 14px}
+.comparison article:first-child{border-top:4px solid var(--green)}
+.diagram{margin:22px 0 0;max-width:880px}
+@media(max-width:760px){.evidence,.comparison{grid-template-columns:1fr}}
 @media(max-width:760px){.hero,.poster{grid-template-columns:1fr}}
 @media(max-width:520px){.rates{grid-template-columns:1fr}.rate{padding:14px}.wrap{width:calc(100% - 32px)}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="./">DrivingBeacon</a><nav aria-label="Research page"><a href="#evaluation">Evaluation</a><a href="#publications">Publications</a><a href="#poster">SICSA poster</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="./">DrivingBeacon</a><nav aria-label="Research page"><a href="#evaluation">Evaluation</a><a href="#conference">INLG award and poster</a><a href="#comparison">System comparison</a><a href="#publications">Publications</a></nav></div></header>
 <main class="wrap">
 <section class="hero" aria-labelledby="title">
 <div>
-<a class="award" href="https://aclanthology.org/2026.inlg-long.pdf#page=6">Best Evaluation Award · INLG 2026</a>
+<p class="affiliation">Doctoral research · University of Aberdeen</p>
+<a class="award" href="#conference">Best Evaluation Award · INLG 2026</a>
 <h1 id="title">DrivingBeacon</h1>
 <p class="intro">A research system that turns driving data into personalized feedback after a trip.</p>
 <p>Dr Jawwad Baig designed, built, and evaluated DrivingBeacon during his PhD in Computer Science at the University of Aberdeen. The prototype combines smartphone sensor data with road and location context. It uses natural language generation to explain detected events in plain language so drivers can reflect on their journeys.</p>
@@ -73,6 +83,33 @@ footer{padding:26px 0;color:var(--muted)}
 </div>
 <p>The differences across phases were statistically significant (<i>p</i> &lt; .0001 for the overall phase effect). The study tracked detected events and used a within-driver design without a parallel control group. The three-week follow-up measured short-term changes. The evaluation did not measure crashes or injuries.</p>
 <p><a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">Read the study results and limitations in Section 6.1 and Table 4</a></p>
+</section>
+<section id="conference" aria-labelledby="conference-title">
+<h2 id="conference-title">INLG 2026 · Best Evaluation Award</h2>
+<p>The 19th International Conference on Natural Language Generation recognised the paper by Iniakpokeikiye Peter Thompson, Jawwad Baig, Ehud Reiter, and Dewei Yi. Thompson and Baig contributed equally. <a href="https://aclanthology.org/2026.inlg-long.pdf#page=6">See the award listing in the conference proceedings</a>.</p>
+<div class="evidence">
+<figure>
+<h3>Conference research poster</h3>
+<a href="./inlg-2026-poster.pdf"><img src="./inlg-2026-poster-preview.jpg" width="849" height="1200" loading="lazy" alt="INLG 2026 poster comparing DrivingBeacon in the UK and Safe Drive Africa in Nigeria"></a>
+<figcaption><a href="./inlg-2026-poster.pdf">Open the full-size A0 poster PDF</a> · <a href="./inlg-2026-poster.jpg">High-resolution image, 3,200 px tall</a></figcaption>
+</figure>
+<figure>
+<h3>Original award certificate</h3>
+<a href="./inlg-2026-award.pdf"><img src="./inlg-2026-award.jpg" width="1350" height="955" loading="lazy" alt="INLG 2026 Best Evaluation Award certificate naming all four paper authors"></a>
+<figcaption><a href="./inlg-2026-award.pdf">Open the original certificate PDF</a></figcaption>
+</figure>
+</div>
+</section>
+<section id="comparison" aria-labelledby="comparison-title">
+<h2 id="comparison-title">How DrivingBeacon compares</h2>
+<p>Telematics can record speed, braking and phone activity. The design question is what those observations can tell a driver about a particular journey. DrivingBeacon combines recorded events with available road and place information to explain recurring patterns after the trip.</p>
+<div class="comparison">
+<article><h3>DrivingBeacon · UK</h3><p>Uses speed-limit data and nearby places to give detected events context. The system selects supported observations and adapts the tone of daily or weekly post-trip reports.</p><p><a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">UK system and evaluation</a></p></article>
+<article><h3>SaferDrive · 2018</h3><p>Earlier research used telematics to produce weekly text feedback delivered through a smartphone app. Its real-world evaluation reported changes in driving measures, particularly speeding.</p><p><a href="https://www.cambridge.org/core/journals/natural-language-engineering/article/abs/saferdrive-an-nlgbased-behaviour-change-support-system-for-drivers/CF95423993FB789B82E0661ED472C069">SaferDrive research paper</a></p></article>
+<article><h3>Safe Drive Africa · Nigeria</h3><p>Combines daily tips grounded in Nigerian traffic rules with weekly coaching reports. The study excluded speeding from its outcome because reliable digital speed-limit data were sparse.</p><p><a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">Nigerian system and evaluation</a></p></article>
+</div>
+<p class="note">The INLG paper compares design choices in the UK and Nigerian systems. The studies used different event definitions, durations and recruitment, so their outcome rates do not establish which system works better.</p>
+<figure class="diagram"><img src="./drivingbeacon-feedback.svg" width="1200" height="450" loading="lazy" alt="DrivingBeacon diagram showing journey data and road context feeding a personalized post-trip report"><figcaption>DrivingBeacon prototype workflow · based on the UK architecture in the <a href="https://aclanthology.org/2026.inlg-long.60.pdf#page=7">published comparison</a>.</figcaption></figure>
 </section>
 <section id="publications" aria-labelledby="papers-title">
 <h2 id="papers-title">Publications and recognition</h2>

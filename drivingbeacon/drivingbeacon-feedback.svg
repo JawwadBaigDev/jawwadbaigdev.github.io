@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-labelledby="title desc">
+  <title id="title">DrivingBeacon</title>
+  <desc id="desc">Journey data, road context and a personalized report form the DrivingBeacon post-trip feedback workflow.</desc>
+  <rect width="1200" height="450" rx="28" fill="#102843"/>
+  <g fill="#fff" font-family="system-ui, sans-serif">
+    <text x="55" y="93" font-size="56" font-weight="750">DrivingBeacon</text>
+    <text x="58" y="144" font-size="26" fill="#b9dedb">How a journey becomes post-trip feedback</text>
+    <g font-size="26" font-weight="700" fill="#142841">
+      <rect x="54" y="210" width="324" height="176" rx="18" fill="#edf3fb"/>
+      <rect x="438" y="210" width="324" height="176" rx="18" fill="#edf3fb"/>
+      <rect x="822" y="210" width="324" height="176" rx="18" fill="#d5f2e8"/>
+      <text x="79" y="270">Journey data</text>
+      <text x="463" y="270">Road context</text>
+      <text x="847" y="270">Personalized report</text>
+    </g>
+    <g font-size="21" fill="#334964">
+      <text x="79" y="320">Speed, braking and</text><text x="79" y="351">phone activity</text>
+      <text x="463" y="320">Speed limits, road type</text><text x="463" y="351">and nearby places</text>
+      <text x="847" y="320">Plain-language feedback</text><text x="847" y="351">to review after parking</text>
+    </g>
+  </g>
+  <path d="M390 298h32m-10-10 10 10-10 10m362-10h32m-10-10 10 10-10 10" fill="none" stroke="#90e7ce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
