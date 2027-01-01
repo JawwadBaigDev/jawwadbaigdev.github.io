@@ -129,4 +129,5 @@ dd{padding-top:0;border:0}
 .poster img{width:88px;border-radius:6px}
 .poster a>span{padding:0}
 }
+@media(max-width:420px){header nav{flex-wrap:wrap;justify-content:flex-start;gap:4px 12px}header nav a{white-space:nowrap}}
 @media(max-width:365px){.actions{align-items:flex-start;flex-direction:column}nav{font-size:13px}.hero .label:first-child:before{display:none}}
